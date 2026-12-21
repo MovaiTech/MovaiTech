@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02112E,55:065A9E,100:00C2E8&height=210&section=header&text=MOV%CE%9BiTech&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=Ideas%20que%20avanzan&descSize=24&descAlignY=62&animation=fadeIn" width="100%" alt="MOVΛiTech — Ideas que avanzan" />
+<img src="assets/banner.svg" width="100%" alt="MOVΛiTech — Ideas que avanzan" />
 
 ### Sistemas e soluções em tecnologia conforme a necessidade do seu negócio
 
@@ -68,6 +68,6 @@ Conte o desafio. A **MOVΛiTech** desenha a tecnologia sob medida.
 
 <sub>🇧🇷 Português · 🇪🇸 Español · 🇺🇸 English — atendemos em três idiomas.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2E8,55:065A9E,100:02112E&height=110&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>

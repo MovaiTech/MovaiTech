@@ -35,8 +35,6 @@
 
 </div>
 
-## 🐍 A cobrinha das contribuições
-
 <div align="center">
 
 <picture>

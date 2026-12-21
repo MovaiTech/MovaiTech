@@ -5,9 +5,9 @@
 ### Sistemas e soluções em tecnologia conforme a necessidade do seu negócio
 
 <p>
-  <a href="https://www.movaitech.com"><img src="https://img.shields.io/badge/Site-movaitech.com-065A9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site" /></a>
-  <a href="https://wa.me/5531997443574"><img src="https://img.shields.io/badge/WhatsApp-%2B55%2031%2099744--3574-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="mailto:contato@movaitech.com"><img src="https://img.shields.io/badge/E--mail-contato@movaitech.com-02112E?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://www.movaitech.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Site-movaitech.com-065A9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site" /></a>
+  <a href="https://wa.me/5531997443574" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WhatsApp-%2B55%2031%2099744--3574-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:contato@movaitech.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/E--mail-contato@movaitech.com-02112E?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=00C2E8&center=true&vCenter=true&width=720&lines=Automatize.+Integre.+Escale.;Aplicativos+e+sistemas+sob+medida;Automa%C3%A7%C3%A3o+e+intelig%C3%AAncia+artificial;Tecnologia+que+trabalha+pelo+seu+neg%C3%B3cio" alt="Automatize. Integre. Escale." />
@@ -31,20 +31,20 @@
 
 <div align="center">
 
-  <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /></a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /></a>
-  <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" /></a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5" /></a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3" /></a>
-  <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS" /></a>
-  <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" /></a>
-  <a href="https://supabase.com" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase" /></a>
-  <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL" /></a>
-  <a href="https://www.cloudflare.com" title="Cloudflare"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" height="48" alt="Cloudflare" /></a>
-  <a href="https://github.com" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /></a>
-  <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" /></a>
-  <a href="https://aistudio.google.com" title="Google AI Studio"><img src="https://skillicons.dev/icons?i=gemini&theme=dark" width="48" height="48" alt="Google AI Studio" /></a>
-  <a href="https://muse.ai" title="Muse"><img src="https://raw.githubusercontent.com/MovaiTech/MovaiTech/main/assets/muse.svg" width="48" height="48" alt="Muse" /></a>
+  <a href="https://www.typescriptlang.org" target="_blank" rel="noopener noreferrer" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" /></a>
+  <a href="https://react.dev" target="_blank" rel="noopener noreferrer" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" /></a>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank" rel="noopener noreferrer" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" rel="noopener noreferrer" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3" /></a>
+  <a href="https://tailwindcss.com" target="_blank" rel="noopener noreferrer" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS" /></a>
+  <a href="https://nodejs.org" target="_blank" rel="noopener noreferrer" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js" /></a>
+  <a href="https://supabase.com" target="_blank" rel="noopener noreferrer" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" height="48" alt="Supabase" /></a>
+  <a href="https://www.postgresql.org" target="_blank" rel="noopener noreferrer" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL" /></a>
+  <a href="https://www.cloudflare.com" target="_blank" rel="noopener noreferrer" title="Cloudflare"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" height="48" alt="Cloudflare" /></a>
+  <a href="https://github.com" target="_blank" rel="noopener noreferrer" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" /></a>
+  <a href="https://git-scm.com" target="_blank" rel="noopener noreferrer" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" /></a>
+  <a href="https://aistudio.google.com" target="_blank" rel="noopener noreferrer" title="Google AI Studio"><img src="https://www.gstatic.com/images/branding/productlogos/ai_studio/v1/web-96dp/logo_ai_studio_color_2x_web_96dp.png" width="48" height="48" alt="Google AI Studio" /></a>
+  <a href="https://muse.ai" target="_blank" rel="noopener noreferrer" title="Muse"><img src="https://www.google.com/s2/favicons?domain=muse.ai&sz=128" width="48" height="48" alt="Muse" /></a>
 
 </div>
 
